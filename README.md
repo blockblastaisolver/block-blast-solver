@@ -1,4 +1,4 @@
-# **Block-Blast-Solver**
+# **Block Blast Solver**
 
 Most Block Blast puzzle players lose to boards they could have cleared. Block Blast AI Solver shows you exactly where every piece goes before that happens.
 Upload your screenshot, solve your Block Blast puzzle in seconds, or play the game right here in your browser and install it as a Progressive Web App without ever visiting an app store.
